@@ -1,1 +1,6 @@
-# Synergy, a collaborative io game
+# Synergy - A fun, cooperative, online io game
+Join your friends in *synergy*, a simplistic game about teamwork.
+Players play as blocks with a goal to get one player to the portal at the right edge of the level.
+Play with four players, a red square, blue square, green square, and yellow square.
+The player has the option to invite friends to play or enjoy the game with random people.
+Currently, the game is in pre-alpha. The developers of the game, EliTheCoder and Huday.object, are working on making this a successful game with a large community of players. The aspect of the game currently being worked on is collisions and multiplayer. Ironically, one of the developers, Huday.object has not really developed, he is learning javascript currently and is helping with the simply programmed parts of the games. EliTheCoder, our lead developer, has programmed games in the past: <https://github.com/EliTheCoder>. Eli's games tend to take long amounts of time to develop because they are programmed by one developer, himself. One of the games he is most proud of is Warfare Station: <http://warfarestation.tk>
